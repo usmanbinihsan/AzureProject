@@ -1,0 +1,9 @@
+{
+	"name": "df-az-project",
+	"location": "australiaeast",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "d0c2e8e4-00ab-44ab-8e67-f3df78359ae4",
+		"tenantId": "14e2fe70-eaa7-4505-a552-846ada427ba7"
+	}
+}
