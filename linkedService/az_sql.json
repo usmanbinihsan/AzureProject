@@ -1,0 +1,17 @@
+{
+	"name": "az_sql",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "AzureSqlDatabase",
+		"typeProperties": {
+			"server": "az-project-server-us-au.database.windows.net",
+			"database": "az-project-db-us-au",
+			"encrypt": "mandatory",
+			"trustServerCertificate": false,
+			"authenticationType": "SQL",
+			"userName": "adminusman",
+			"encryptedCredential": "ew0KICAiVmVyc2lvbiI6ICIyMDE3LTExLTMwIiwNCiAgIlByb3RlY3Rpb25Nb2RlIjogIktleSIsDQogICJTZWNyZXRDb250ZW50VHlwZSI6ICJQbGFpbnRleHQiLA0KICAiQ3JlZGVudGlhbElkIjogIkRBVEFGQUNUT1JZQEM3N0ZGNTZGLTZGNUYtNDMxMi05MjY3LTMzNTdDMUVCNEE1RV84MzYyYjE5Zi1lZDc4LTRmY2QtOGZlYS1kYjAwNjU0ZDMyNGYiDQp9"
+		}
+	}
+}
