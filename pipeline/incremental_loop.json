@@ -335,7 +335,7 @@
 					{
 						"schema": "dbo",
 						"table": "DimDate",
-						"cdc_col": "updated_at",
+						"cdc_col": "",
 						"from_date": ""
 					},
 					{
